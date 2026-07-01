@@ -1,0 +1,70 @@
+Attached Element Context from Integrated Browser
+
+Element: div.css-text-146c3p1.r-fontSize-ubezar.r-fontWeight-1kfrs79
+
+URL: http://localhost:8081/
+
+HTML Path: div#root > div.css-view-g5y9jx > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-bottom-1p0dtai.r-left-1d2f490.r-position-u8s1d.r-right-zchlnj.r-top-ipm5af.r-pointerEvents-12vffkv > div.css-view-g5y9jx.r-bottom-1p0dtai.r-left-1d2f490.r-position-u8s1d.r-right-zchlnj.r-top-ipm5af.r-pointerEvents-12vffkv > div.css-view-g5y9jx.r-flex-13awgt0.r-pointerEvents-12vffkv > div.css-view-g5y9jx.r-flex-13awgt0.r-pointerEvents-12vffkv > div.css-view-g5y9jx.r-minHeight-2llsf.r-pointerEvents-12vffkv > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-bottom-1p0dtai.r-left-1d2f490.r-position-u8s1d.r-right-zchlnj.r-top-ipm5af.r-pointerEvents-12vffkv > div.css-view-g5y9jx.r-bottom-1p0dtai.r-left-1d2f490.r-position-u8s1d.r-right-zchlnj.r-top-ipm5af.r-pointerEvents-12vffkv > div.css-view-g5y9jx.r-flex-13awgt0.r-pointerEvents-12vffkv > div.css-view-g5y9jx.r-flex-13awgt0.r-pointerEvents-12vffkv > div.css-view-g5y9jx.r-minHeight-2llsf.r-pointerEvents-12vffkv > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-flex-13awgt0 > div.css-view-g5y9jx.r-alignItems-obd0qt.r-height-1iud8zs.r-justifyContent-1777fci.r-paddingInline-cxgwc0 > div.css-view-g5y9jx.r-cursor-1loqt21.r-touchAction-1otgn73 > div.css-view-g5y9jx > div.css-text-146c3p1.r-fontSize-ubezar.r-fontWeight-1kfrs79
+
+Outer HTML:
+```html
+<div dir="auto" class="css-text-146c3p1 r-fontSize-ubezar r-fontWeight-1kfrs79" style="color: rgb(108, 99, 255);">Skip</div>
+```
+
+Dimensions:
+- top: 14px
+- left: 827px
+- width: 31px
+- height: 22px
+
+CSS:
+```css
+element { color: rgb(108, 99, 255); }
+.css-text-146c3p1 { background-color: rgba(0, 0, 0, 0); border: 0px solid black; box-sizing: border-box; color: rgb(0, 0, 0); display: inline; font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; list-style: none; margin: 0px; padding: 0px; position: relative; text-align: start; text-decoration: none; white-space: pre-wrap; overflow-wrap: break-word; }
+.r-fontWeight-1kfrs79 { font-weight: 600; }
+.r-fontSize-ubezar { font-size: 16px; }
+
+/* Inherited */
+.css-view-g5y9jx { list-style: none }
+.r-cursor-1loqt21 { cursor: pointer }
+
+/* Resolved values */
+margin: 0px;
+padding: 0px;
+border: 0px solid rgb(0, 0, 0);
+text-decoration: rgb(108, 99, 255);
+white-space: pre-wrap;
+background-color: rgba(0, 0, 0, 0);
+box-sizing: border-box;
+color: rgb(108, 99, 255);
+cursor: pointer;
+display: block;
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+font-feature-settings: normal;
+font-kerning: auto;
+font-language-override: normal;
+font-optical-sizing: auto;
+font-size: 16px;
+font-size-adjust: none;
+font-stretch: 100%;
+font-style: normal;
+font-variant-alternates: normal;
+font-variant-caps: normal;
+font-variant-east-asian: normal;
+font-variant-emoji: normal;
+font-variant-ligatures: normal;
+font-variant-numeric: normal;
+font-variant-position: normal;
+font-variation-settings: normal;
+font-weight: 600;
+height: 21.6px;
+line-height: normal;
+list-style-image: none;
+list-style-position: outside;
+list-style-type: none;
+overflow-wrap: break-word;
+position: relative;
+text-align: start;
+unicode-bidi: isolate /*UA*/;
+width: 30.9375px;
+```
